@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title description">
-  <title id="title">AI Infrastructure / Cloud Native</title>
-  <desc id="description">Research computing portfolio: GPU clusters, Kubernetes, RDMA and model serving.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" xml:lang="zh-CN" role="img" aria-labelledby="title description">
+  <title id="title">AI 基础设施 / 云原生</title>
+  <desc id="description">科研算力作品集：GPU 集群、Kubernetes、RDMA 与模型服务。</desc>
   <defs>
     <linearGradient id="background" x2="1" y2="1"><stop stop-color="#132820"/><stop offset="1" stop-color="#25473a"/></linearGradient>
     <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#799484" opacity=".16"/></pattern>
@@ -15,8 +15,10 @@
     <circle cx="960" cy="114" r="5"/><circle cx="1050" cy="164" r="6"/><circle cx="1140" cy="114" r="5"/><circle cx="960" cy="172" r="4"/><circle cx="1140" cy="172" r="4"/>
   </g>
   <rect x="54" y="53" width="42" height="4" rx="2" fill="#c6f292"/>
-  <text x="54" y="93" fill="#b9ddc9" font-family="ui-monospace,Menlo,monospace" font-size="16" letter-spacing="3">RESEARCH COMPUTING / PORTFOLIO</text>
-  <text x="50" y="172" fill="#f3f8f2" font-family="system-ui,Arial,sans-serif" font-size="57" font-weight="750">AI Infrastructure</text>
-  <text x="53" y="230" fill="#c6f292" font-family="system-ui,Arial,sans-serif" font-size="45" font-weight="700">/ Cloud Native</text>
-  <text x="55" y="278" fill="#d2e3d8" font-family="system-ui,Arial,sans-serif" font-size="19" letter-spacing="1">GPU Clusters  ·  Kubernetes  ·  RDMA  ·  Model Serving</text>
+  <g font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC',system-ui,sans-serif">
+    <text x="54" y="93" fill="#b9ddc9" font-size="21" letter-spacing="3">科研算力作品集</text>
+    <text x="50" y="183" fill="#f3f8f2" font-size="66" font-weight="750">AI 基础设施 <tspan fill="#c6f292">/ 云原生</tspan></text>
+    <text x="54" y="233" fill="#b9ddc9" font-size="19" letter-spacing="2">AI INFRASTRUCTURE / CLOUD NATIVE</text>
+    <text x="54" y="280" fill="#e1ece0" font-size="23">GPU 集群 · Kubernetes · RDMA · 模型服务</text>
+  </g>
 </svg>

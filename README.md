@@ -1,19 +1,19 @@
-![AI Infrastructure / Cloud Native — GPU clusters, Kubernetes, and model serving](./assets/profile-banner.svg)
+![科研算力作品集：AI 基础设施、云原生、GPU 集群与模型服务](./assets/profile-banner.svg)
 
-I design infrastructure for research workloads, from GPU cluster topology and operating baselines to the cloud control plane that researchers use to submit jobs, serve models, and track usage.
+面向科研场景设计 AI 基础设施。从机房 GPU 集群的网络、存储和调度，到云上科研租户的训练提交、模型服务和用量计量。
 
-## Selected work
+## 代表项目
 
-### GPU cluster infrastructure
-An architecture and delivery reference for separate training, inference, and validation pools. It covers rail-optimized InfiniBand, Kubernetes and Volcano scheduling, Lustre storage, observability, and staged acceptance.
+### GPU 智算集群
+训练、推理与验证资源池的架构与交付方案，覆盖 Rail-Optimized InfiniBand、Kubernetes / Volcano 调度、Lustre 并行存储、可观测性和分级验收。
 
-**Design focus:** keep training collectives, storage, and management traffic on separate paths; measure single-node and fabric performance before scaling up.
+**设计重点：** 将训练集体通信、存储流量和管理流量分离；先验证单机性能和链路基线，再逐步扩大验收规模。
 
-### Research tenant platform
-An Alibaba Cloud ACK reference design that separates the cloud tenant control plane from on-premises GPU execution. The local demo covers training submissions, simulated inference, scoped API keys, and separate GPU-hour and token usage.
+### 科研租户云平台
+基于阿里云 ACK 的混合云参考方案：云上负责租户控制，机房负责 GPU 执行。本地 Demo 覆盖训练提交、模拟推理、带权限范围的 API Key，以及 GPU 卡时与 Token 用量试算。
 
-**Design focus:** make job submission idempotent and distinguish cloud infrastructure cost from tenant metering.
+**设计重点：** 同一训练申请重试不重复调度，云资源成本与租户用量分开核算。
 
 ---
 
-这些是架构设计与交付参考项目。租户控制台 Demo 已在本地验证；没有将 Demo 或规划数据描述为生产运行结果。源代码仓库保持私有。
+项目为架构设计与交付参考。租户控制台 Demo 已在本地验证，未接入生产算力。源代码仓库保持私有。
